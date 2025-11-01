@@ -1,0 +1,108 @@
+# ====================================
+# Unreal Engine Project Git Ignore
+# Compatible with UE5.x + Git LFS
+# ====================================
+
+# Visual Studio / IDE
+.vs/
+.idea/
+*.sln
+*.suo
+*.VC.db
+*.VC.opendb
+.vscode/
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic Libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static Libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+*.ipa
+
+# Build system files
+.vsconfig
+
+# Engine Generated Project Files
+*.xcodeproj
+*.xcworkspace
+
+# Precompiled Assets
+SourceArt/**/*.png
+SourceArt/**/*.tga
+
+# Binaries
+Binaries/*
+Plugins/**/Binaries/*
+
+# Builds
+Build/*
+!Build/*/
+Build/*/**
+!Build/*/PakBlacklist*.txt
+!Build/**/*.ico
+
+# Built data for maps
+*_BuiltData.uasset
+
+# Configuration and Saved data
+Saved/*
+Intermediate/*
+Plugins/**/Intermediate/*
+
+# Cache
+DerivedDataCache/*
+
+# Logs
+*.log
+
+# Auto-save backups
+Autosaves/*
+
+# Local temporary files
+*.tmp
+*.temp
+*.bak
+
+# Ignore backup umaps or autosaves
+*_BuiltData.umap
+*_AUTOSAVE.umap
+*_AUTOSAVE.uasset
+
+# Ignore user-specific Editor settings
+*.user
+*.userprefs
+
+# Ignore .vs folders from Rider / Visual Studio
+.vs/
+
+# Ignore platform-specific build folders
+WindowsNoEditor/
+Windows/
+MacNoEditor/
+LinuxNoEditor/
+Android/
+iOS/
+
+# ============================
+# End of Unreal Engine .gitignore
+# ============================
